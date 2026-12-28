@@ -1,0 +1,11 @@
+# The versions that this starter installs. They were tested together.
+# name version sha256 address
+core 1.1.2 b8054c8d419d7a5a51d1f31976085d1d85737a4597b80c516662a30ba4568aee https://github.com/fsx-framework/fsx-core/releases/download/v1.1.2/fsx-1.1.2-linux-x86_64.tar.gz
+lib 0.1.1 9066dac861b730eec5c5b55285825492ed2f20c75ad3b2d6c8966580c963e557 https://github.com/fsx-framework/fsx-lib/releases/download/v0.1.1/fsx-lib-0.1.1.zip
+target 0.1.0 24f3aee9cdb10dbd215aae4dadaadf37d3a56a0d9d837eb27328cdf9983bcd59 https://github.com/fsx-framework/fsx-target/releases/download/v0.1.0/fsx-target-0.1.0.zip
+inventory 0.1.1 5b44b68750c5d2881d3cef1cb4a8c4de01e45339f812843146927f352ebe42a8 https://github.com/fsx-framework/fsx-inventory/releases/download/v0.1.1/fsx-inventory-0.1.1.zip
+characters 0.2.0 ba9cdce38d3c6521134ff8377a55b99d7b4e25567fc932f2774761c4b1e50872 https://github.com/fsx-framework/fsx-characters/releases/download/v0.2.0/fsx-characters-0.2.0.zip
+appearance 0.1.0 7be9eb7c5faccba342854ed49bc8689f0bc5fc0c1d9d4a001c9d5abf18e21a6b https://github.com/fsx-framework/fsx-appearance/releases/download/v0.1.0/fsx-appearance-0.1.0.zip
+appearance_pictures 0.1.0 9fa324e6e8c802178f8cd72be3358f2fa7b50476d4539eb3655b303e52ba1e74 https://github.com/fsx-framework/fsx-appearance/releases/download/v0.1.0/fsx-appearance-pictures-0.1.0.zip
+interiors 0.1.0 264023baeedc5755ffda04291e8e8880d95059216aa1b789d90b99d1399f9ba1 https://github.com/fsx-framework/fsx-interiors/releases/download/v0.1.0/fsx-interiors-0.1.0.zip
+hud 0.2.0 ae813cbd54da1f9b289a9c4ef059bd095c171160fbcb783927e65931725b3daf https://github.com/fsx-framework/fsx-hud/releases/download/v0.2.0/fsx-hud-0.2.0.zip

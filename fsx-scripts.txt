@@ -1,0 +1,10 @@
+# Which FSX scripts does this server run? Write yes or no behind each one, save
+# the file and restart the server. The core and its library are always there.
+
+characters = yes            # choose, create and play characters
+appearance = yes            # clothing shops, barber, tattoos, outfits
+appearance_pictures = yes   # pictures of the clothes in the shops (17 MB)
+inventory = yes             # bag, trunk, stashes, drops
+target = yes                # third eye: look at something, choose what to do
+hud = yes                   # health, food, water, money, map, speedometer
+interiors = yes             # buildings that are empty without it
